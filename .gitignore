@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Vite production build output (Cloudflare Pages builds this automatically)
+dist/
+dist-ssr/
+*.local
+
+# Cloudflare Workers & D1 local emulator state (ready for Phase 5)
+.wrangler/
+.dev.vars
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & npm debug files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Windows & macOS system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor directories & caches
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
